@@ -524,6 +524,7 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
             <bitfield pos="25" name="LATE_DEPTH_MSAA"/>
             <bitfield pos="26" name="FORWARD_W"/>
             <bitfield pos="28" name="WRITE_DISABLE"/>
+            <bitfield pos="31" name="SAMPLE_MASK_OUT"/> <!-- take the sample mask from the PS -->
         </reg32>
         <reg32 offset="0x00E0C" name="UNK00E0C" value="0x00000000"/> <!-- HALTI2 -->
         <reg32 offset="0x00E10" name="MULTISAMPLE_UNK00E10" value="0x00000000" length="4" stride="4"/>
@@ -560,6 +561,7 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
             <bitfield pos="3" name="SATURATE_RT2"/>
             <bitfield pos="4" name="SATURATE_RT3"/>
             <bitfield high="10" low="8" name="RT_COUNT"/> <!-- number of render targets minus one -->
+            <bitfield pos="20" name="SAMPLE_MASK_OUT"/> <!-- sample mask in the low bits of t0.w -->
         </reg32>
         <reg32 offset="0x01014" name="PERF_COUNTER" brief="Performance counter control"/>
         <reg32 offset="0x01018" name="START_PC" value="0x01000000"/>
