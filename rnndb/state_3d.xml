@@ -914,7 +914,11 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
             -->
             <bitfield high="9" low="8" name="SINGLE_BUFFER"/>
             <bitfield pos="10" name="DITHER_MODE_MASK"/>
-            <bitfield pos="11" name="UNK11"/> <!-- Alpha related -->
+            <bitfield pos="11" name="SWIZZLE_MASK"/>
+            <bitfield high="13" low="12" name="SWIZZLE_R" type="TEXTURE_SWIZZLE"/>
+            <bitfield high="15" low="14" name="SWIZZLE_G" type="TEXTURE_SWIZZLE"/>
+            <bitfield high="17" low="16" name="SWIZZLE_B" type="TEXTURE_SWIZZLE"/>
+            <bitfield high="19" low="18" name="SWIZZLE_A" type="TEXTURE_SWIZZLE"/>
             <bitfield high="21" low="20" name="UNK20"/> <!-- Depth related -->
             <bitfield pos="23" name="UNK20_MASK"/>
             <bitfield high="26" low="24" name="UNK24"/> <!-- SMALL_MSAA -->
