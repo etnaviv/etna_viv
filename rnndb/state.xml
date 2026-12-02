@@ -519,7 +519,7 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
                     <value value="0" name="OFF"/>
                     <value value="2" name="ON"/>
                 </bitfield>
-                <bitfield high="23" low="16" name="START" brief="Starting offset of element data"/>
+                <bitfield high="26" low="16" name="START" brief="Starting offset of element data"/>
                 <!-- END field moved to CONFIG1 for HALTI5 -->
             </reg32>
             <reg32 offset="0x17880" name="UNK17880"/>
