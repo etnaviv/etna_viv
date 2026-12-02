@@ -129,6 +129,7 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
         <value value="7" name="UNSIGNED_INT_2_10_10_10_REV"/>
         <value value="8" name="FLOAT"/> <!-- Also used for int using glVertexAttribIPointer -->
         <value value="9" name="HALF_FLOAT"/>
+        <value value="10" name="UNSIGNED_BYTE_BGRA" brief="Four bytes with blue first"/>
         <value value="11" name="FIXED" brief="16.16 fixed point"/>
         <value value="12" name="INT_10_10_10_2"/>
         <value value="13" name="UNSIGNED_INT_10_10_10_2"/>
