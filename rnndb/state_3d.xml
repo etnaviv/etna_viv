@@ -552,7 +552,7 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
             <bitfield pos="16" name="DUAL16" brief="Enable dual-16 mode for PS"/>
         </reg32>
         <reg32 offset="0x0100C" name="TEMP_REGISTER_CONTROL" brief="Temporary register control" value="0x00000000">
-            <bitfield high="5" low="0" name="NUM_TEMPS" type="uint" brief="Number of temporary registers"/>
+            <bitfield high="6" low="0" name="NUM_TEMPS" type="uint" brief="Number of temporary registers"/>
         </reg32>
         <reg32 offset="0x01010" name="CONTROL" value="0x00000000">
             <bitfield pos="0" name="BYPASS"/>
