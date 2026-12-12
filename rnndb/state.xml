@@ -530,7 +530,7 @@ xsi:schemaLocation="http://nouveau.freedesktop.org/ rules-ng.xsd">
             <reg32 offset="0x17980" name="UNK17980"/>
             <reg32 offset="0x17A00" name="SCALE" value="0x3F800000" type="float"/>
             <reg32 offset="0x17A80" name="CONFIG1">
-                <bitfield high="7" low="0" name="END" brief="End offset of element data minus start of this consecutive stretch"/>
+                <bitfield high="8" low="0" name="END" brief="End offset of element data minus start of this consecutive stretch"/>
                 <bitfield pos="11" name="NONCONSECUTIVE" brief="Enable when this is not consecutive to next element, or it is the last element"/>
             </reg32>
         </stripe>
